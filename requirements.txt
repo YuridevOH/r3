@@ -1,0 +1,4 @@
+# Requisitos de Ambiente
+node.js >= 18.0.0
+git >= 2.40.0
+vs_code >= 1.80.0
